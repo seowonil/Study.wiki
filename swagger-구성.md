@@ -9,5 +9,8 @@
     * 참조 : package-com.swi.study.backend.swagger, java-AplicationConfig.java 
   * 상황에 따라 api사용자 정보 apiInfo 만들기
     * 참조 : package-com.swi.study.backend.swagger, java-AplicationConfig.java
- * Branch : https://github.com/seowonil/Study/tree/study_setting_swagger 
+* 실행방법
+  * 프로젝트 실행
+  * 접속 : http://localhost:8080/swagger-ui.html
+* Branch : https://github.com/seowonil/Study/tree/study_setting_swagger 
 
