@@ -11,6 +11,6 @@
 * /dev
   - 시스템 디바이스(device)파일을 저장하고 있는 디렉토리
   - 하드디스크 장치파일 /dev/sda, CD-ROM 장치파일 /dev/cdrom 등과 같은 장치파일들이 존재하는 디렉토리
- * /etc
+* /etc
   - 시스템의 거의 모든 설정파일이 존재하는 디렉토리
   - /etc/sysconfig(시스템 제어판용 설정파일), /etc/passwd(사용자관리 설정파일), /etc/named.conf(DNS 설정파일) 등과 같은 파일들이 존재
