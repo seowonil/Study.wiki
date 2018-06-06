@@ -140,8 +140,8 @@
   * TCP
      - 연결형 서비스
      - 데이터 수신여부를 확인
-     - 연결설정(3-way HandShaking)
-     - 연결해제(4-way HandShaking)
+     - 연결설정(3-way HandShaking) : 접속요청(C->S), 요청수락(S->C), 요청수락확인(C->S)
+     - 연결해제(4-way HandShaking) : 연결종료(C->S), 메시지확인 및 통신종료대기(S->C), 통신종료(S->C), 연결종료확인(C->S)
      - 전송 속도가 UDP에 비해 느림
   * UDP
      - 비연결형 서비스
