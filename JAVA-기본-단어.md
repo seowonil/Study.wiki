@@ -168,3 +168,9 @@
 ---
 26. 제너릭스
   * 컴파일 시 메소드, 컬렉션 클래스 등의 타입을 체크해주는 자바의 기능
+---
+27. 컬렉션
+  * 데이터를 저장하는 기본적인 자료구조들을 한 곳에 모아 관리
+  * List(LinkedList, Statck, Vector, ArrayList) : 순서가 있는 데이터의 집합(중복을 허용)
+  * Set(HashSet, TreeSet) : 순서를 유지 않은 데이터의 집합(중복을 허용하지 않음)
+  * Map(HashMap, TreeMap, Hash Table, Properties)  : Key, Value로 이루어진 데이터의 집합(중복을 허용하지 않음)
