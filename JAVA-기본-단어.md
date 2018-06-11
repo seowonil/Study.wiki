@@ -232,3 +232,32 @@
   * package : 결과물 생성
   * install : 빌드된 내용을 내부 메이븐 저장소로 보냄
   * deploy : 결과물 배포
+---
+32. Sort
+  * 선택정렬 : 현재 위치에 들어갈 값을 찾아 정렬
+  * 삽입정렬 : 현재 위치에서, 그 이하의 배열들을 비교하여 자신이 들어갈 위치를 찾아 그 위치에 삽입하는 알고리즘
+  * 버블정렬 : 매번 연속된 두개 인덱스를 비교하여, 정한 기준의 값을 뒤로 넘겨 정렬
+  * 퀵정렬 : pivot point라고 기준이 되는 값을 하나 설정하는데, 이  값을 기준으로 작은 값은 왼쪽, 큰 값은 오른쪽으로 옮기는 방식으로 정렬, 가장 빠름
+  * `public static int partition(int arr[], int left, int right) {`
+    `int pivot = arr[(left + right) / 2];`
+    `while (left < right) {`
+        `while ((arr[left] < pivot) && (left < right))`
+            `left++;`
+        `while ((arr[right] > pivot) && (left < right))`
+            `right--;`
+        `if (left < right) {`
+            `int temp = arr[left];`
+            `arr[left] = arr[right];`
+            `arr[right] = temp;`
+        `}`
+    `}`
+    `return left;`
+`}`
+`public static void quickSort(int arr[], int left, int right) {`
+    `if (left < right) {`
+        `int pivotNewIndex = partition(arr, left, right);`
+        `quickSort(arr, left, pivotNewIndex - 1);`
+        `quickSort(arr, pivotNewIndex + 1, right);`
+    `}`
+`}`
+
