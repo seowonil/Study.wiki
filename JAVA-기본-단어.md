@@ -265,3 +265,16 @@
   * 애플리케이션이 시작될 때 어떤 클래스를 최초 한번만 메모리를 할당하고 그 메모리에 객체를 만들어 사용
   * 고정된 메모리 영역을 얻으면서 한번의 new객체를 사용하기 때문에 메모리 낭비를 방지
   * 고정 메모리를 사용하기 때문에 객체 데이터의 공유가 쉬움
+---
+34. http 헤더구조
+  * 요청 : 메소드, Accept, user-Agent, Host, Refer, Cookie, Accept-Languagr, Accept-Encoding
+  * 응답 : http 버전 응답, Server, Date, Content-Type, Last-Modified, Content-Length, ETag
+---
+35. Spring모듈
+  * Spring Core  : Spring의 핵심기능을 제공, Bean를 관리
+  * Spring Context : 어플리케이션 생명주기 이벤트, 유효성 검증 지원
+  * Spring AOP : 모든 객체의 AOP가 가능하도록 지원
+  * Spring DAO : 다른 데이터 베이스 벤더들의 예외 핸들링과 오류메시지를 관리
+  * Spring ORM : 플러그인 되어 있으며, Object Relational(JPA, Hibernate) 툴을 제공
+  * Spring Web : web기반의 Context 지원
+  * Spring Web Mvc : MVC 모듈을 구성 지원
